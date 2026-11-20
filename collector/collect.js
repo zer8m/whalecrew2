@@ -21,7 +21,7 @@ async function post(url, params) {
 }
 async function fetchBoard(no, key) {
   const r = await post(API, { AUTH_KEY: key, P_board_no: String(no) });
-  if (!r.ok) throw new Error(`board ${no}: HTTP ${r.status}`);
+  if (!r.ok) throw new Error(`board ${no}: HTTP ${r.status} ${(await r.text().catch(() => '')).slice(0, 120)}`); // 학교가 보낸 사유(예: Unauthorized IP)까지 남긴다
   const j = await r.json();
   if (!Array.isArray(j.RESULT)) throw new Error(`board ${no}: ${JSON.stringify(j.OutBlock || j).slice(0, 120)}`);
   return j.RESULT;
