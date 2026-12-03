@@ -1,9 +1,10 @@
 // 학내 게시판 수집 → site/data/{학과id}.json. GitHub Actions에서 하루 4회 실행.
-// CNU_KEY=... node collector/collect.js
+// CNU_KEY=... node collector/collect.js  (키가 없거나 API가 막히면 학과 홈페이지를 직접 읽는다)
 const fs = require('fs');
 const path = require('path');
 const E = require('../extension/extract.js');
 const { fetchAcademic } = require('./academic.js');
+const { crawlBoard } = require('./crawl.js');
 
 const API = 'https://api.cnu.ac.kr/svc/offcam/pub/homepageboardContents';
 const LIST_API = 'https://api.cnu.ac.kr/svc/offcam/pub/cmsBoard';
@@ -74,13 +75,14 @@ function readJson(f) {
 
 async function main() {
   const key = process.env.CNU_KEY;
-  if (!key) throw new Error('CNU_KEY 환경변수가 없습니다');
+  let apiDown = !key; // API가 401(IP 차단·키 만료)이면 나머지 게시판은 바로 크롤링으로
+  if (!key) console.error('CNU_KEY 없음: 홈페이지 크롤링만 합니다');
   const colleges = readJson(path.join(__dirname, '..', 'extension', 'departments.json'));
   fs.mkdirSync(OUT, { recursive: true });
 
   // 게시판 점검용: 학교 API 게시판 목록(1건 호출)
   let listed = null;
-  try { const r = await post(LIST_API, { AUTH_KEY: key }); listed = new Map((await r.json()).RESULT.map((b) => [+b.board_no, b.board_nm.trim()])); } catch (e) { console.error('cmsBoard:', e.message); }
+  if (key) try { const r = await post(LIST_API, { AUTH_KEY: key }); listed = new Map((await r.json()).RESULT.map((b) => [+b.board_no, b.board_nm.trim()])); } catch (e) { console.error('cmsBoard:', e.message); }
 
   const cache = new Map(); // board no → items | Error (학과끼리 게시판을 공유한다)
   const rowsOf = new Map(); // board no → API가 준 글 수
@@ -96,12 +98,21 @@ async function main() {
       if (!cache.has(b.no)) {
         try {
           calls++;
-          const rows = await fetchBoard(b.no, key);
+          let rows, src = 'api';
+          try {
+            if (apiDown) throw new Error('API 건너뜀');
+            rows = await fetchBoard(b.no, key);
+          } catch (e) {
+            if (/HTTP 401/.test(e.message)) apiDown = true;
+            if (!b.url) throw new Error(`board ${b.no}: API 실패, 홈페이지 주소 없음(지난 수집분 유지)`);
+            if (!/건너뜀/.test(e.message)) console.error(e.message, '→ 홈페이지 크롤링');
+            rows = await crawlBoard(b); src = 'web';
+          }
           rowsOf.set(b.no, rows.length);
           const items = toItems(rows, b);
           cache.set(b.no, items);
           const latest = rows.reduce((m, x) => Math.max(m, timeOf(x)), 0);
-          report[b.no] = { name: b.name, inList: listed ? listed.has(b.no) : null, rows: rows.length, latest: latest ? new Date(latest).toISOString().slice(0, 10) : null, items: items.length, url: !!b.url };
+          report[b.no] = { name: b.name, inList: listed ? listed.has(b.no) : null, rows: rows.length, latest: latest ? new Date(latest).toISOString().slice(0, 10) : null, items: items.length, url: !!b.url, src };
         } catch (e) { fails++; console.error(e.message); cache.set(b.no, e); report[b.no] = { name: b.name, inList: listed ? listed.has(b.no) : null, error: e.message, url: !!b.url }; }
       }
       const got = cache.get(b.no);
