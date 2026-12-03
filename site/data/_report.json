@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T12:05:45.930Z",
+ "at": "2026-12-03T12:20:15.759Z",
  "calls": 128,
  "fails": 28,
  "boards": {
@@ -33,7 +33,7 @@
   "196": {
    "name": "공지사항 학부",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 196: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "202": {
@@ -57,13 +57,13 @@
   "228": {
    "name": "공지사항",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 228: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "229": {
    "name": "취업소식",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 229: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "247": {
@@ -384,7 +384,7 @@
   "1170": {
    "name": "공지사항 - 학부",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 1170: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "1184": {
@@ -561,13 +561,13 @@
   "1620": {
    "name": "공지사항 > 공지사항",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 1620: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "1705": {
    "name": "융합시스템공지사항",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 1705: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "1756": {
@@ -582,7 +582,7 @@
   "1824": {
    "name": "알림마당 > 공지사항",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 1824: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "1845": {
@@ -615,7 +615,7 @@
   "2241": {
    "name": "학부공지",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 2241: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "2251": {
@@ -630,7 +630,7 @@
   "2374": {
    "name": "공지사항",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 2374: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "2384": {
@@ -708,7 +708,7 @@
   "2707": {
    "name": "일반소식",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 2707: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "2749": {
@@ -741,7 +741,7 @@
   "2844": {
    "name": "학과공지",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 2844: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "2850": {
@@ -765,7 +765,7 @@
   "2897": {
    "name": "공지사항",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 2897: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "2980": {
@@ -798,7 +798,7 @@
   "3236": {
    "name": "열린마당 > 공지사항",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 3236: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "3373": {
@@ -822,13 +822,13 @@
   "3614": {
    "name": "공지사항 > 학부공지",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 3614: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "3617": {
    "name": "공지사항 > 학과소식",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 3617: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "3792": {
@@ -843,7 +843,7 @@
   "3794": {
    "name": "공지사항 > 장학공지",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 3794: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "3920": {
@@ -876,7 +876,7 @@
   "3942": {
    "name": "공지사항 > 장학금",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 3942: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "4383": {
@@ -900,7 +900,7 @@
   "4479": {
    "name": "커뮤니티 > 공지사항",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 4479: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "4645": {
@@ -915,14 +915,14 @@
   "5057": {
    "name": "공지사항",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 5057: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "5296": {
    "name": "학부공지사항",
    "inList": null,
    "rows": 57,
-   "latest": "2026-12-01",
+   "latest": "2026-12-02",
    "items": 7,
    "url": true,
    "src": "web"
@@ -939,7 +939,7 @@
   "5355": {
    "name": "공지사항",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 5355: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "5363": {
@@ -990,19 +990,19 @@
   "6206": {
    "name": "공지사항 > 국토안보",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 6206: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "6207": {
    "name": "공지사항 > 해양안보",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 6207: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "6293": {
    "name": "학과공지",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 6293: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "6369": {
@@ -1017,13 +1017,13 @@
   "6903": {
    "name": "학교생활 소식",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 6903: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "6937": {
    "name": "학과공지 | 학부 | 공모전 및 대외활동 등",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 6937: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "7086": {
@@ -1038,13 +1038,13 @@
   "7087": {
    "name": "학부공지_비교과",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 7087: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "7164": {
    "name": "학과소식",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 7164: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   },
   "7171": {
@@ -1059,7 +1059,7 @@
   "7375": {
    "name": "공지사항 > 취창업게시판",
    "inList": null,
-   "error": "API 건너뜀",
+   "error": "board 7375: API 실패, 홈페이지 주소 없음(지난 수집분 유지)",
    "url": false
   }
  }
