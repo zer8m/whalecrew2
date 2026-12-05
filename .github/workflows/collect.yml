@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 0,3,6,9 * * *' # 9·12·15·18시 KST. 119건×4=476건 (일일 한도 1000건)
   workflow_dispatch:
+    inputs:
+      skip_collect:
+        description: '수집 건너뛰고 커밋된 데이터만 배포(로컬 수집분 올릴 때)'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ['site/**', 'extension/departments.json', 'extension/extract.js', 'collector/**']
@@ -32,6 +37,7 @@ jobs:
           node-version: 22
       - run: node --test "collector/*.test.js"
       - name: 학내 게시판 수집
+        if: ${{ !inputs.skip_collect }}
         env:
           CNU_KEY: ${{ secrets.CNU_KEY }}
         run: node collector/collect.js

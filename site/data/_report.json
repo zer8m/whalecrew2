@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T13:59:29.132Z",
+ "at": "2026-12-05T07:37:17.315Z",
  "calls": 128,
  "fails": 28,
  "boards": {
@@ -17,7 +17,7 @@
    "inList": null,
    "rows": 50,
    "latest": "2026-11-11",
-   "items": 3,
+   "items": 2,
    "url": true,
    "src": "web"
   },
@@ -224,7 +224,7 @@
    "inList": null,
    "rows": 58,
    "latest": "2026-12-03",
-   "items": 7,
+   "items": 6,
    "url": true,
    "src": "web"
   },
@@ -242,7 +242,7 @@
    "inList": null,
    "rows": 50,
    "latest": "2026-11-30",
-   "items": 2,
+   "items": 1,
    "url": true,
    "src": "web"
   },
@@ -321,7 +321,7 @@
   "969": {
    "name": "공지사항",
    "inList": null,
-   "rows": 65,
+   "rows": 62,
    "latest": "2026-12-03",
    "items": 12,
    "url": true,
@@ -332,7 +332,7 @@
    "inList": null,
    "rows": 58,
    "latest": "2026-11-22",
-   "items": 8,
+   "items": 7,
    "url": true,
    "src": "web"
   },
@@ -491,7 +491,7 @@
    "inList": null,
    "rows": 52,
    "latest": "2026-11-26",
-   "items": 18,
+   "items": 17,
    "url": true,
    "src": "web"
   },
@@ -588,7 +588,7 @@
   "1845": {
    "name": "정보마당 > 공지사항",
    "inList": null,
-   "rows": 61,
+   "rows": 60,
    "latest": "2026-12-02",
    "items": 28,
    "url": true,
@@ -656,7 +656,7 @@
    "inList": null,
    "rows": 53,
    "latest": "2026-11-08",
-   "items": 4,
+   "items": 3,
    "url": true,
    "src": "web"
   },
@@ -672,7 +672,7 @@
   "2583": {
    "name": "공지사항(학부)",
    "inList": null,
-   "rows": 57,
+   "rows": 56,
    "latest": "2026-12-03",
    "items": 11,
    "url": true,
@@ -701,7 +701,7 @@
    "inList": null,
    "rows": 51,
    "latest": "2026-12-03",
-   "items": 13,
+   "items": 12,
    "url": true,
    "src": "web"
   },
@@ -882,7 +882,7 @@
   "4383": {
    "name": "공지사항",
    "inList": null,
-   "rows": 51,
+   "rows": 50,
    "latest": "2026-12-03",
    "items": 4,
    "url": true,
@@ -963,7 +963,7 @@
   "5695": {
    "name": "sis notice",
    "inList": null,
-   "rows": 52,
+   "rows": 51,
    "latest": "2026-12-01",
    "items": 2,
    "url": true,
