@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T09:10:47.491Z",
+ "at": "2026-12-05T18:03:44.856Z",
  "calls": 128,
  "fails": 28,
  "boards": {
@@ -215,7 +215,7 @@
    "inList": null,
    "rows": 50,
    "latest": "2026-12-03",
-   "items": 35,
+   "items": 33,
    "url": true,
    "src": "web"
   },
@@ -314,7 +314,7 @@
    "inList": null,
    "rows": 50,
    "latest": "2026-11-24",
-   "items": 8,
+   "items": 7,
    "url": true,
    "src": "web"
   },
@@ -377,7 +377,7 @@
    "inList": null,
    "rows": 56,
    "latest": "2026-12-03",
-   "items": 6,
+   "items": 5,
    "url": true,
    "src": "web"
   },
@@ -417,7 +417,7 @@
   "1211": {
    "name": "학부 공지사항",
    "inList": null,
-   "rows": 58,
+   "rows": 57,
    "latest": "2026-12-03",
    "items": 22,
    "url": true,
@@ -491,7 +491,7 @@
    "inList": null,
    "rows": 52,
    "latest": "2026-11-26",
-   "items": 17,
+   "items": 16,
    "url": true,
    "src": "web"
   },
@@ -692,7 +692,7 @@
    "inList": null,
    "rows": 58,
    "latest": "2026-11-15",
-   "items": 10,
+   "items": 9,
    "url": true,
    "src": "web"
   },
