@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T17:57:11.160Z",
+ "at": "2026-12-12T14:28:56.468Z",
  "calls": 128,
  "fails": 28,
  "boards": {
@@ -7,7 +7,7 @@
    "name": "학과공지",
    "inList": null,
    "rows": 69,
-   "latest": "2026-11-09",
+   "latest": "2026-12-06",
    "items": 24,
    "url": true,
    "src": "web"
@@ -25,7 +25,7 @@
    "name": "학부 공지",
    "inList": null,
    "rows": 55,
-   "latest": "2026-11-26",
+   "latest": "2026-12-06",
    "items": 0,
    "url": true,
    "src": "web"
@@ -39,9 +39,9 @@
   "202": {
    "name": "학과공지 > 학부",
    "inList": null,
-   "rows": 53,
-   "latest": "2026-11-23",
-   "items": 3,
+   "rows": 51,
+   "latest": "2026-12-09",
+   "items": 4,
    "url": true,
    "src": "web"
   },
@@ -79,7 +79,7 @@
    "name": "공지사항",
    "inList": null,
    "rows": 56,
-   "latest": "2026-11-29",
+   "latest": "2026-12-10",
    "items": 1,
    "url": true,
    "src": "web"
@@ -106,8 +106,8 @@
    "name": "공지사항 > 학사공지",
    "inList": null,
    "rows": 58,
-   "latest": "2026-12-03",
-   "items": 25,
+   "latest": "2026-12-07",
+   "items": 28,
    "url": true,
    "src": "web"
   },
@@ -115,7 +115,7 @@
    "name": "공지사항 > 취업정보",
    "inList": null,
    "rows": 51,
-   "latest": "2026-11-29",
+   "latest": "2026-12-06",
    "items": 13,
    "url": true,
    "src": "web"
@@ -124,7 +124,7 @@
    "name": "공지사항 > 사업단소식",
    "inList": null,
    "rows": 50,
-   "latest": "2026-12-01",
+   "latest": "2026-12-09",
    "items": 28,
    "url": true,
    "src": "web"
@@ -133,7 +133,7 @@
    "name": "커뮤니티 > 학부공지사항",
    "inList": null,
    "rows": 55,
-   "latest": "2026-11-30",
+   "latest": "2026-12-08",
    "items": 10,
    "url": true,
    "src": "web"
@@ -142,7 +142,7 @@
    "name": "정보광장 > 장학 공지사항",
    "inList": null,
    "rows": 50,
-   "latest": "2026-10-22",
+   "latest": "2026-12-08",
    "items": 3,
    "url": true,
    "src": "web"
@@ -151,8 +151,8 @@
    "name": "정보광장 > 공지사항",
    "inList": null,
    "rows": 50,
-   "latest": "2026-11-15",
-   "items": 4,
+   "latest": "2026-12-07",
+   "items": 3,
    "url": true,
    "src": "web"
   },
@@ -187,8 +187,8 @@
    "name": "공지사항 > 공지사항",
    "inList": null,
    "rows": 59,
-   "latest": "2026-11-23",
-   "items": 7,
+   "latest": "2026-12-09",
+   "items": 6,
    "url": true,
    "src": "web"
   },
@@ -196,8 +196,8 @@
    "name": "공지사항",
    "inList": null,
    "rows": 50,
-   "latest": "2026-12-03",
-   "items": 10,
+   "latest": "2026-12-08",
+   "items": 11,
    "url": true,
    "src": "web"
   },
@@ -214,7 +214,7 @@
    "name": "공지사항-학부",
    "inList": null,
    "rows": 50,
-   "latest": "2026-12-03",
+   "latest": "2026-12-10",
    "items": 33,
    "url": true,
    "src": "web"
@@ -223,8 +223,8 @@
    "name": "게시판 > 학부공지",
    "inList": null,
    "rows": 58,
-   "latest": "2026-12-03",
-   "items": 5,
+   "latest": "2026-12-09",
+   "items": 6,
    "url": true,
    "src": "web"
   },
@@ -233,7 +233,7 @@
    "inList": null,
    "rows": 50,
    "latest": "2026-11-29",
-   "items": 15,
+   "items": 14,
    "url": true,
    "src": "web"
   },
@@ -259,8 +259,8 @@
    "name": "간호학과 > 공지사항 > 학부",
    "inList": null,
    "rows": 57,
-   "latest": "2026-12-03",
-   "items": 8,
+   "latest": "2026-12-06",
+   "items": 9,
    "url": true,
    "src": "web"
   },
@@ -268,8 +268,8 @@
    "name": "공지사항-학부",
    "inList": null,
    "rows": 57,
-   "latest": "2026-11-23",
-   "items": 3,
+   "latest": "2026-12-01",
+   "items": 4,
    "url": true,
    "src": "web"
   },
@@ -277,8 +277,8 @@
    "name": "공지사항-취업",
    "inList": null,
    "rows": 51,
-   "latest": "2026-11-26",
-   "items": 0,
+   "latest": "2026-12-08",
+   "items": 1,
    "url": true,
    "src": "web"
   },
@@ -287,7 +287,7 @@
    "inList": null,
    "rows": 54,
    "latest": "2026-12-02",
-   "items": 3,
+   "items": 2,
    "url": true,
    "src": "web"
   },
@@ -321,9 +321,9 @@
   "969": {
    "name": "공지사항",
    "inList": null,
-   "rows": 62,
-   "latest": "2026-12-03",
-   "items": 12,
+   "rows": 63,
+   "latest": "2026-12-07",
+   "items": 13,
    "url": true,
    "src": "web"
   },
@@ -331,7 +331,7 @@
    "name": "공지사항 - 학부",
    "inList": null,
    "rows": 58,
-   "latest": "2026-11-22",
+   "latest": "2026-12-08",
    "items": 7,
    "url": true,
    "src": "web"
@@ -340,7 +340,7 @@
    "name": "공지사항",
    "inList": null,
    "rows": 56,
-   "latest": "2026-11-23",
+   "latest": "2026-12-09",
    "items": 5,
    "url": true,
    "src": "web"
@@ -357,7 +357,7 @@
   "1083": {
    "name": "학과 공지사항",
    "inList": null,
-   "rows": 54,
+   "rows": 52,
    "latest": "2026-12-01",
    "items": 4,
    "url": true,
@@ -366,17 +366,17 @@
   "1125": {
    "name": "학부공지사항",
    "inList": null,
-   "rows": 56,
-   "latest": "2026-12-03",
-   "items": 16,
+   "rows": 54,
+   "latest": "2026-12-10",
+   "items": 17,
    "url": true,
    "src": "web"
   },
   "1146": {
    "name": "학부 공지사항",
    "inList": null,
-   "rows": 56,
-   "latest": "2026-12-03",
+   "rows": 57,
+   "latest": "2026-12-10",
    "items": 5,
    "url": true,
    "src": "web"
@@ -391,7 +391,7 @@
    "name": "커뮤니티 > 공지사항",
    "inList": null,
    "rows": 50,
-   "latest": "2026-12-02",
+   "latest": "2026-12-08",
    "items": 11,
    "url": true,
    "src": "web"
@@ -400,8 +400,8 @@
    "name": "학부 공지사항",
    "inList": null,
    "rows": 58,
-   "latest": "2026-12-03",
-   "items": 26,
+   "latest": "2026-12-10",
+   "items": 25,
    "url": true,
    "src": "web"
   },
@@ -417,9 +417,9 @@
   "1211": {
    "name": "학부 공지사항",
    "inList": null,
-   "rows": 57,
-   "latest": "2026-12-03",
-   "items": 22,
+   "rows": 58,
+   "latest": "2026-12-10",
+   "items": 21,
    "url": true,
    "src": "web"
   },
@@ -427,15 +427,15 @@
    "name": "공지사항 - 학부",
    "inList": null,
    "rows": 52,
-   "latest": "2026-12-03",
-   "items": 22,
+   "latest": "2026-12-10",
+   "items": 20,
    "url": true,
    "src": "web"
   },
   "1247": {
    "name": "학부공지사항",
    "inList": null,
-   "rows": 60,
+   "rows": 59,
    "latest": "2026-12-01",
    "items": 4,
    "url": true,
@@ -482,7 +482,7 @@
    "inList": null,
    "rows": 53,
    "latest": "2026-12-02",
-   "items": 6,
+   "items": 5,
    "url": true,
    "src": "web"
   },
@@ -490,8 +490,8 @@
    "name": "게시판 > 공지사항",
    "inList": null,
    "rows": 52,
-   "latest": "2026-11-26",
-   "items": 16,
+   "latest": "2026-12-07",
+   "items": 17,
    "url": true,
    "src": "web"
   },
@@ -535,8 +535,8 @@
    "name": "공지사항 > 학부",
    "inList": null,
    "rows": 53,
-   "latest": "2026-12-02",
-   "items": 7,
+   "latest": "2026-12-07",
+   "items": 6,
    "url": true,
    "src": "web"
   },
@@ -588,18 +588,18 @@
   "1845": {
    "name": "정보마당 > 공지사항",
    "inList": null,
-   "rows": 60,
-   "latest": "2026-12-02",
-   "items": 28,
+   "rows": 63,
+   "latest": "2026-12-10",
+   "items": 24,
    "url": true,
    "src": "web"
   },
   "2003": {
    "name": "대학 > 대학공지",
    "inList": null,
-   "rows": 63,
-   "latest": "2026-12-03",
-   "items": 30,
+   "rows": 64,
+   "latest": "2026-12-10",
+   "items": 28,
    "url": true,
    "src": "web"
   },
@@ -637,8 +637,8 @@
    "name": "학부공지사항",
    "inList": null,
    "rows": 56,
-   "latest": "2026-12-03",
-   "items": 7,
+   "latest": "2026-12-09",
+   "items": 8,
    "url": true,
    "src": "web"
   },
@@ -672,8 +672,8 @@
   "2583": {
    "name": "공지사항(학부)",
    "inList": null,
-   "rows": 56,
-   "latest": "2026-12-03",
+   "rows": 57,
+   "latest": "2026-12-08",
    "items": 11,
    "url": true,
    "src": "web"
@@ -700,8 +700,8 @@
    "name": "공지사항(학부)",
    "inList": null,
    "rows": 51,
-   "latest": "2026-12-03",
-   "items": 12,
+   "latest": "2026-12-06",
+   "items": 11,
    "url": true,
    "src": "web"
   },
@@ -714,7 +714,7 @@
   "2749": {
    "name": "공지사항",
    "inList": null,
-   "rows": 54,
+   "rows": 53,
    "latest": "2026-12-02",
    "items": 1,
    "url": true,
@@ -747,7 +747,7 @@
   "2850": {
    "name": "학부공지_학사일반",
    "inList": null,
-   "rows": 58,
+   "rows": 57,
    "latest": "2026-11-25",
    "items": 19,
    "url": true,
@@ -781,8 +781,8 @@
    "name": "학과공지",
    "inList": null,
    "rows": 52,
-   "latest": "2026-11-30",
-   "items": 9,
+   "latest": "2026-12-06",
+   "items": 7,
    "url": true,
    "src": "web"
   },
@@ -805,8 +805,8 @@
    "name": "알림마당 > 공지사항",
    "inList": null,
    "rows": 58,
-   "latest": "2026-12-03",
-   "items": 24,
+   "latest": "2026-12-09",
+   "items": 26,
    "url": true,
    "src": "web"
   },
@@ -835,7 +835,7 @@
    "name": "학부 공지사항",
    "inList": null,
    "rows": 57,
-   "latest": "2026-10-27",
+   "latest": "2026-12-10",
    "items": 0,
    "url": true,
    "src": "web"
@@ -882,8 +882,8 @@
   "4383": {
    "name": "공지사항",
    "inList": null,
-   "rows": 50,
-   "latest": "2026-12-03",
+   "rows": 52,
+   "latest": "2026-12-10",
    "items": 4,
    "url": true,
    "src": "web"
@@ -907,8 +907,8 @@
    "name": "학사공지",
    "inList": null,
    "rows": 50,
-   "latest": "2026-11-26",
-   "items": 30,
+   "latest": "2026-12-06",
+   "items": 29,
    "url": true,
    "src": "web"
   },
@@ -921,9 +921,9 @@
   "5296": {
    "name": "학부공지사항",
    "inList": null,
-   "rows": 57,
-   "latest": "2026-12-02",
-   "items": 7,
+   "rows": 58,
+   "latest": "2026-12-09",
+   "items": 9,
    "url": true,
    "src": "web"
   },
@@ -931,8 +931,8 @@
    "name": "커뮤니티 > 학부공지사항",
    "inList": null,
    "rows": 50,
-   "latest": "2026-12-01",
-   "items": 20,
+   "latest": "2026-12-10",
+   "items": 21,
    "url": true,
    "src": "web"
   },
@@ -973,8 +973,8 @@
    "name": "커뮤니티 > 공지사항",
    "inList": null,
    "rows": 52,
-   "latest": "2026-11-18",
-   "items": 5,
+   "latest": "2026-12-09",
+   "items": 6,
    "url": true,
    "src": "web"
   },
@@ -982,7 +982,7 @@
    "name": "공지사항 > 학부",
    "inList": null,
    "rows": 52,
-   "latest": "2026-12-03",
+   "latest": "2026-12-08",
    "items": 0,
    "url": true,
    "src": "web"
